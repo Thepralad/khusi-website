@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Conversation With Prof. John Rainford | Khushi</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'void': '#050505',
+                        'paper': '#e0e0e0',
+                        'steel': '#333333',
+                    },
+                    fontFamily: {
+                        'serif': ['"Cormorant Garamond"', 'serif'],
+                        'mono': ['"Space Mono"', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+        ::selection {
+            background: #e0e0e0;
+            color: #050505;
+        }
+        .border-theme {
+            border-color: #262626;
+        }
+    </style>
+</head>
+<body class="font-mono antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-void border-b border-theme flex justify-between items-center px-4 py-3 md:px-8">
+        <a href="index.html" class="text-sm font-bold tracking-widest uppercase hover:text-white transition-colors">Khushi</a>
+        <div class="flex gap-6 text-xs md:text-sm text-gray-500">
+            <a href="index.html#journal" class="hover:text-white underline-offset-4 decoration-1 hover:underline">← Back to Journal</a>
+        </div>
+    </nav>
+
+    <!-- Main Article Container -->
+    <main class="mt-16 md:mt-20 border-l border-r border-theme max-w-4xl mx-auto min-h-screen bg-[#0a0a0a]">
+        
+        <!-- Article Header -->
+        <header class="border-b border-theme p-8 md:p-16 flex flex-col gap-6">
+            <div class="flex flex-col md:flex-row justify-between text-xs text-gray-500 uppercase tracking-widest font-bold">
+                <span>[ Education & Leadership ]</span>
+                <span>Nov 23, 2025</span>
+            </div>
+            
+            <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl leading-[0.95] text-white">
+                A Conversation With <br>
+                <span class="italic text-gray-400">Prof. John Rainford</span>
+            </h1>
+            
+            <p class="text-sm md:text-base text-gray-400 max-w-xl border-l border-gray-700 pl-4 ml-1">
+                Why practical education matters more than theory in a rapidly changing world.
+            </p>
+        </header>
+
+        <!-- Article Body -->
+        <article class="p-8 md:p-16 text-sm md:text-base leading-loose text-gray-300">
+            
+            <p class="mb-8 first-letter:text-5xl first-letter:font-serif first-letter:mr-2 first-letter:float-left first-letter:text-white">
+                Today, I had a Google Meet conversation with Prof. John Rainford from the UK, a man who has spent years helping people grow through leadership, communication, and practical training. What started as a simple discussion turned into one of the most eye-opening lessons on what education should look like.
+            </p>
+
+            <p class="mb-12">
+                Prof. John believes that education fails when it stays in theory. According to him, real learning begins when you apply, experiment, and experience things outside the classroom. He said something that stayed with me:
+            </p>
+
+            <!-- Blockquote -->
+            <blockquote class="border-l-2 border-white pl-6 md:pl-10 my-12 py-2">
+                <p class="font-serif text-2xl md:text-4xl italic text-white leading-tight">
+                    “If you want people to grow, stop giving them answers. Give them real situations.”
+                </p>
+                <footer class="mt-4 text-xs text-gray-500 uppercase tracking-widest">— Prof. John Rainford</footer>
+            </blockquote>
+
+            <p class="mb-8">
+                We spoke about how young people today don’t need more information — they need exposure, clarity, and practical tools. He shared that his entire vision is to bring learning into real life: through conversations, real examples, leadership practice, and hands-on experiences that prepare you for the world, not just exams.
+            </p>
+
+            <p class="mb-8">
+                Listening to him made me reflect on my own journey. I didn’t learn by memorizing chapters — I learned by working with people from Australia and the UK, building skills from home, and now by exploring Mumbai to understand how leadership really works.
+            </p>
+
+            <p class="mb-12">
+                The biggest takeaway from Prof. John was this:
+            </p>
+
+            <!-- Pull Quote -->
+            <div class="bg-white text-black p-8 my-12 transform -rotate-1 md:ml-[-2rem] md:mr-[-2rem] shadow-lg">
+                <p class="font-serif text-3xl md:text-5xl text-center">
+                    “Experience is the only teacher that never lies.”
+                </p>
+            </div>
+
+            <p class="mb-8">
+                For youth like us, this is a reminder: Don’t wait for the perfect course or perfect moment. Start doing. Start learning from real people, real situations, and real conversations.
+            </p>
+
+            <hr class="border-theme my-12">
+
+            <p class="text-xs text-gray-500 italic">
+                This blog is my small effort to bring that kind of practical wisdom to everyone — just like I’m learning along the way.
+            </p>
+
+        </article>
+
+        <!-- Footer / Next Steps -->
+        <footer class="border-t border-theme bg-void p-8 md:p-12 text-center">
+            <h3 class="font-serif text-2xl italic text-white mb-6">Keep Reading</h3>
+            <div class="flex justify-center gap-4 text-xs font-mono">
+                <a href="index.html" class="border border-gray-700 px-6 py-3 hover:bg-white hover:text-black transition-colors"><a href="../index.html">Return to home</a></a>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
